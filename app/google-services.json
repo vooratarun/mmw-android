@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "663664478665",
+    "project_id": "makemywin-23ddb",
+    "storage_bucket": "makemywin-23ddb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663664478665:android:7ee921158d1f1fd51d4018",
+        "android_client_info": {
+          "package_name": "com.makemywin.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "663664478665-lcfjmpu776cfch3ggrhjqpiau8df57uf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB65ovkpYeREn7chWHLr3m7LSaGSDcvhpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "663664478665-lcfjmpu776cfch3ggrhjqpiau8df57uf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

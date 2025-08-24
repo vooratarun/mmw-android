@@ -1,0 +1,223 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">MakeMyWin</string>
+    <string name="hello">Hello</string>
+    <string name="lets_get_started">Let’s Get Started</string>
+    <string name="login_or_create_account">Login or Create Account</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="message_sms_verify">We will send an sms with a verification code on this number</string>
+    <string name="enter_number">Enter Number</string>
+    <string name="enter_code">Enter Code</string>
+    <string name="msg_otp_sent">We’ve sent an SMS with a verification code to %s to proceed</string>
+    <string name="terms_conditions_text"><![CDATA[By clicking, I confirm that I am over 18 years of age and not a resident of Karnataka, Andhra Pradesh, Assam, Nagaland, Odisha, Sikkim, Telangana & Meghalaya & agree to the ]]></string>
+    <string name="didnt_receive_code">didn’t receive code? </string>
+    <string name="resend_otp_timer">resend OTP in </string>
+    <string name="text_region_restrictions"><![CDATA[Residents of Karnataka, Meghalaya, Andhra Pradesh, Assam, Nagaland, Odisha, Sikkim & Telangana are not allowed to play online skill games for money under appplicable law.]]></string>
+    <string name="select_state">Select State</string>
+    <string name="enter_your_name_optional">Enter Your Name (optional)</string>
+    <string name="enter_your_dob">Enter Your DOB</string>
+    <string name="enter_refer_code_optional">Enter Referral Code (optional)</string>
+    <string name="select_your_state_star">Select Your State*</string>
+    <string name="select_your_state">Select Your State</string>
+    <string name="tell_us_about_yourself">Tell us about yourself</string>
+    <string name="next">Next</string>
+    <string name="add">Add</string>
+    <string name="remove">Remove</string>
+    <string name="player_image">Player image</string>
+    <string name="reset">Reset</string>
+    <string name="credits_left">Credits Left</string>
+    <string name="private_contests">Private Contests</string>
+    <string name="playing">Playing</string>
+    <string name="not_in_playing">Not in Playing</string>
+    <string name="join_contest">Join Contest</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="join">Join</string>
+    <string name="players">Players</string>
+    <string name="points">Points</string>
+    <string name="credits">Credits</string>
+    <string name="auto_create">AutoCreate⚡</string>
+    <string name="manual_create">Manual Create</string>
+    <string name="lineups_out">Lineups out!</string>
+    <string name="edit_team">Edit Team</string>
+    <string name="confirm_captain_and_vice_captain" tools:ignore="TypographyOther">Confirm Captain(C) &amp; Vice Captain(VC)</string>
+    <string name="preview">Preview</string>
+    <string name="_continue">Continue</string>
+    <string name="reset_confirmation">Do you really want to reset your team?</string>
+    <string name="reset_warning">If you reset, your team will not be saved!</string>
+    <string name="no_create_team">No, Create Team</string>
+    <string name="yes_reset_team">Yes, Reset Team</string>
+    <string name="discard_changes">Discard Changes</string>
+    <string name="continue_editing">Continue Editing</string>
+    <string name="discard_changes_warning">If you go back, your changes will not be saved!</string>
+    <string name="go_back_question">Go Back?</string>
+
+    <string name="wicket_keeper">Wicket Keeper</string>
+    <string name="batman">Batman</string>
+    <string name="bowler">Bowler</string>
+    <string name="all_rounder">All Rounder</string>
+
+    <string name="defence">Defence</string>
+    <string name="mid">Mid</string>
+    <string name="goal_keeper">Goal Keeper</string>
+    <string name="forward">Forward</string>
+
+    <!--My Matches-->
+    <string name="my_matches">My Matches</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="live">Live</string>
+    <string name="completed">Completed</string>
+    <string name="match_starts_in">MATCH STARTS IN</string>
+    <string name="tomorrow">TOMORROW</string>
+    <string name="hh">HH</string>
+    <string name="mm">MM</string>
+    <string name="ss">SS</string>
+    <string name="join_more">Join More</string>
+    <string name="invested">Invested</string>
+    <string name="you_win">You Win</string>
+    <string name="rank">Rank</string>
+    <string name="spots">Spots</string>
+    <string name="my_team">My Team</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="winnings">Winnings</string>
+
+    <!--    Leaderboard-->
+    <string name="points_updated">Points last updated at 20 overs</string>
+    <string name="all_teams">All Teams</string>
+
+    <!--Score Card-->
+    <string name="batter">Batter</string>
+    <string name="did_not_bat">Did not bat</string>
+    <string name="o">O</string>
+    <string name="over">Over</string>
+    <string name="score">Score</string>
+    <string name="m">M</string>
+    <string name="w">W</string>
+    <string name="eco">Eco</string>
+    <string name="r">R</string>
+    <string name="b">B</string>
+    <string name="fours_text">4s</string>
+    <string name="sixes_test">6s</string>
+    <string name="strike_text_text">S/R</string>
+    <string name="fall_of_wickets">Fall of Wickets</string>
+    <string name="settings">Settings</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="money">Money</string>
+    <string name="add_cash">Add Cash</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="deposit_cash_warning">All cashback goes directly to deposit cash. We don\'t have any instant cash or bonus cash.</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="withdrawals">Withdrawals</string>
+    <string name="help">Help</string>
+    <string name="my_reported_issues">My Reported Issues</string>
+    <string name="help_centre">Help Centre</string>
+    <string name="about_us">About Us</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="mmw_fair_play">MakeMyWin Fair Play</string>
+    <string name="logout">Logout</string>
+    <string name="terms_and_conditions"><![CDATA[Terms & Conditions]]></string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="change_account_info">Change Account Info</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="can_not_change_number">The registered phone number cannot be changed once verified</string>
+    <string name="save">Save</string>
+    <string name="get">Get</string>
+    <string name="enter_amount">Enter Amount</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="deposit_success_message">has been successfully added\nto your wallet</string>
+    <string name="done">Done</string>
+    <string name="try_again">Try Again</string>
+    <string name="transaction_id">Transaction ID</string>
+    <string name="deposit_processing">Deposit Processing</string>
+    <string name="deposit_processing_message">Deposit initiated, it may take up to 24 hours for it to reflect in your account. You can check the status in Transaction History.</string>
+    <string name="deposit_failed">Deposit Failed</string>
+    <string name="deposit_failed_message">Any money deducted will automatically will be transferred within 2 – 24 hours.</string>
+    <string name="starts_in_countdown">Starts in %1$s</string>
+    <string name="proceed_to_add_amount">Proceed to Add %1$s</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="placeholder_empty_upcoming_message">There are no upcoming matches yet. Please join any contests by clicking below</string>
+    <string name="placeholder_empty_live_message">You have not joined any matches, Please join any contests by clicking below</string>
+    <string name="placeholder_empty_completed_message">You have not joined any matches yet. Join any contests by clicking below</string>
+
+
+    <!-- Contests   -->
+    <string name="my_contests">My Contests</string>
+
+    <!--    Score-->
+    <string name="scorecard">Scorecard</string>
+
+    <!--    Stats-->
+    <string name="stats">Stats</string>
+
+    <!-- Teams -->
+    <string name="my_teams">My Teams</string>
+
+    <!--Stats-->
+    <string name="percentile_sel_by">%Sel by</string>
+    <string name="percentile_c_by">%C by</string>
+    <string name="percentile_vc_by">%VC by</string>
+    <string name="players_stats_at_match_level">Player stats at match level</string>
+
+    <!--Help Centres-->
+    <string name="what_and_how">What is MMW and how does it work?</string>
+    <string name="what_and_how_desc">MakeMyWin is a skilled based sports fantasy gaming app. Here, you can play your favorite fantasy sports and win real cash using your skills</string>
+    <string name="under_18">I am under 18 years, Could I play on MMW?</string>
+    <string name="under_18_desc">No, you are ineligible to play on this platform</string>
+    <string name="multiple_account">How to play here?</string>
+    <string name="multiple_account_desc">Please refer to Learning Center for more gameplay details</string>
+    <string name="delete_account">Can I delete my MMW account?</string>
+    <string name="delete_account_desc">Sure. Drop an email to support@makemywin.com</string>
+    <string name="info_secure">How to approach for support?</string>
+    <string name="info_secure_desc">You can drop an email to support@makemywin.com</string>
+
+    <!--About Us-->
+    <string name="about_us_lengthy">We, at MakeMyWin, believe fantasy sports is everyone’s cup of tea. We strive to provide the best experience for our gamers with the best winning rate in the industry. Our intent is to give you REAL WINNINGS (win more than what you deposited for a contest, at least 25% more). With our platform, you can create your favorite teams and join contests and win real money. Driven by passion, we built MakeMyWin to maximize rewards to our users with simple contest rules. Join our mission to make winnings more accessible to everyone!</string>
+    >
+    <string name="about_us_mail">For queries, write us to support@makemywin.com</string>
+    <string name="why_us">Why Us</string>
+    <string name="unique_features">Our Unique Features:</string>
+    <string name="winning_rate">Best winning rate in the industry - Only 5 spots per contest out of which 4 winners- 80% winning rate</string>
+    <string name="auto_create_desc">Auto-create team feature-simplifying team creation for users</string>
+    <string name="instant_withdrawl">Instant withdrawals</string>
+
+    <!--Fair Play-->
+    <string name="mmw_fair_play_desc">We, at MakeMyWin, believe fantasy sports is everyone’s cup of tea - Anyone can play this game. We strive to provide the best experience for our gamers with the best winning rate in the industry!</string>
+    <string name="real_player">Real Players Only</string>
+    <string name="real_player_desc">We don’t have any bots at any stage of the game. 100% real players</string>
+    <string name="no_cheat">No Cheating Allowed</string>
+    <string name="no_cheat_desc">Our internal team considers the fraudulent activities with utmost care and bans such behavior and users</string>
+    <string name="sec_priv">Security &amp; Privacy Ensured</string>
+    <string name="sec_priv_desc">We follow best practices to ensure security and privacy of data rigorously </string>
+    <string name="secure_paym">Secure Payments</string>
+    <string name="secure_paym_desc">We integrated with best in the industry - payment gateways and payment gateway integrators to secure all payments</string>
+    <string name="save_team">Save Team</string>
+    <string name="view_upcoming_matches">View Upcoming Matches</string>
+
+    <string name="write_permission">Need permission to install new features</string>
+    <string name="contest_type">Contest Type - %1$s</string>
+    <string name="logout_warning">Are you sure you want to\nend the session?</string>
+    <string name="onboarding_tagline">Play · Win · Draw · Enjoy</string>
+
+    <string name="tnc_url">https://www.makemywin.com/terms-and-condition.html</string>
+    <string name="privacy_url">https://www.makemywin.com/privacy-policy.html</string>
+    <string name="refer_friends">Refer Friends</string>
+    <string name="you_referred">You Referred</string>
+    <string name="share_via">Share via</string>
+    <string name="play_now">Play Now</string>
+    <string name="skip">SKIP</string>
+    <string name="show">Show</string>
+    <string name="cancel">Cancel</string>
+    <string name="filter">Filter</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="sort_by">Sort By</string>
+    <string name="sort_option_one">Relevance (Default)</string>
+    <string name="sort_option_two">Invest: Low to High</string>
+    <string name="sort_option_three">Invest: High to Low</string>
+    <string name="sort_option_four">Spots: Min to Max</string>
+    <string name="sort_option_five">Spots: Max to Min</string>
+    <string name="sort_option_six">Winnings: Max to Min</string>
+    <string name="continue_tagline">Woohoo!! you have 90% winning chances</string>
+    <string name="cntinue">Continue</string>
+
+</resources>

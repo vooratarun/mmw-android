@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="119dp"
+    android:height="190dp"
+    android:viewportWidth="335"
+    android:viewportHeight="540">
+  <path
+      android:pathData="M120,0L215,0A120,120 0,0 1,335 120L335,420A120,120 0,0 1,215 540L120,540A120,120 0,0 1,0 420L0,120A120,120 0,0 1,120 0z"
+      android:fillColor="#D8D8D8"
+      android:fillType="evenOdd"/>
+  <group>
+    <clip-path
+        android:pathData="M120,0L215,0A120,120 0,0 1,335 120L335,420A120,120 0,0 1,215 540L120,540A120,120 0,0 1,0 420L0,120A120,120 0,0 1,120 0z"/>
+    <path
+        android:pathData="M-9,0h51.2v661H-9z"
+        android:fillColor="#00740C"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M41.13,0h51.2v661H41.13z"
+        android:fillColor="#05580D"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M91.27,0h51.2v661H91.27z"
+        android:fillColor="#00740C"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M141.4,0h51.2v661h-51.2z"
+        android:fillColor="#05580D"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M191.54,0h51.2v661h-51.2z"
+        android:fillColor="#00740C"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M241.67,0h51.2v661h-51.2z"
+        android:fillColor="#05580D"
+        android:fillType="evenOdd"/>
+    <path
+        android:pathData="M291.8,0H343v661h-51.2z"
+        android:fillColor="#00740C"
+        android:fillType="evenOdd"/>
+  </group>
+  <group>
+    <clip-path
+        android:pathData="M120,0L215,0A120,120 0,0 1,335 120L335,420A120,120 0,0 1,215 540L120,540A120,120 0,0 1,0 420L0,120A120,120 0,0 1,120 0z"/>
+    <path
+        android:strokeWidth="1"
+        android:pathData="M120.5,0.5L214.5,0.5A120,120 0,0 1,334.5 120.5L334.5,419.5A120,120 0,0 1,214.5 539.5L120.5,539.5A120,120 0,0 1,0.5 419.5L0.5,120.5A120,120 0,0 1,120.5 0.5z"
+        android:fillColor="#00000000"
+        android:strokeColor="#32923C"
+        android:fillType="evenOdd"/>
+  </group>
+</vector>
